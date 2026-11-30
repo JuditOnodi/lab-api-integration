@@ -1,7 +1,5 @@
 # Two brains, zero single point of failure
 
-**Track:** Module 2 — API integration · **When:** Week 3, Day 2 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files
